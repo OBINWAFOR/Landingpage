@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>50 Real Businesses for Nigerian Teens & Young Adults</title>
+  <style>
+    :root {
+      --bg-dark: #0f172a;
+      --bg-light: #f8fafc;
+      --bg-tint: #eff6ff;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --accent: #16a34a;
+      --accent-hover: #15803d;
+      --gold: #facc15;
+      --border: #e2e8f0;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      line-height: 1.6;
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .narrow {
+      max-width: 700px;
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      line-height: 1.25;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 5vw, 2.65rem);
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-size: clamp(1.45rem, 4vw, 2rem);
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      padding: 15px 24px;
+      border-radius: 10px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+      box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: #cbd5e1;
+      font-size: 0.92rem;
+      text-decoration: underline;
+    }
+
+    /* 1. Hero */
+    .hero {
+      background: var(--bg-dark);
+      color: var(--white);
+      padding: 40px 0 46px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #e2e8f0;
+      font-size: 1.05rem;
+      margin-bottom: 22px;
+    }
+
+    .video-slot {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: #cbd5e1;
+      position: relative;
+    }
+
+    .video-slot .badge {
+      background: rgba(250, 204, 21, 0.15);
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .video-slot p {
+      font-size: 0.9rem;
+      margin-bottom: 0;
+      color: #94a3b8;
+    }
+
+    /* Sections */
+    .section {
+      padding: 44px 0;
+    }
+
+    .section-light {
+      background: var(--bg-light);
+    }
+
+    .section-tint {
+      background: var(--bg-tint);
+    }
+
+    /* 2. Lead Magnet */
+    .lead-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .lead-form {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .lead-form input {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .form-msg {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent-hover);
+      display: none;
+    }
+
+    .micro {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+      margin-bottom: 0;
+    }
+
+    /* Lists */
+    .clean-list {
+      list-style: none;
+      margin: 14px 0 18px;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 24px;
+      margin-bottom: 10px;
+      font-size: 0.98rem;
+    }
+
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      left: 6px;
+      color: var(--accent);
+      font-weight: 900;
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+
+    /* 4. Sets Grid & Value Stack */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin: 22px 0 28px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 0;
+    }
+
+    .stack-box {
+      background: var(--white);
+      border: 2px solid var(--accent);
+      border-radius: 14px;
+      padding: 24px 20px;
+    }
+
+    .stack-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.95rem;
+    }
+
+    .stack-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .stack-val {
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .stack-total {
+      margin: 14px 0 18px;
+      padding-top: 12px;
+      border-top: 2px solid var(--border);
+      text-align: center;
+    }
+
+    .strike {
+      text-decoration: line-through;
+      color: #64748b;
+      font-weight: 600;
+    }
+
+    /* 5. Testimonials */
+    .quote-card {
+      background: var(--bg-light);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .quote-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .quote-card p {
+      font-size: 0.94rem;
+      font-style: italic;
+      margin-bottom: 8px;
+    }
+
+    .quote-author {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* 6. Trust Box */
+    .trust-box {
+      background: var(--white);
+      border: 1px solid #bfdbfe;
+      border-radius: 14px;
+      padding: 24px 20px;
+    }
+
+    /* 7. FAQ Accordion */
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 10px;
+      overflow: hidden;
+      background: var(--white);
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 16px;
+      text-align: left;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-q span {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-left: 12px;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease;
+      padding: 0 16px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .faq-item.active .faq-a {
+      max-height: 260px;
+      padding-bottom: 16px;
+    }
+
+    .faq-item.active .faq-q span {
+      transform: rotate(45deg);
+    }
+
+    /* 8. Final Banner */
+    .final-cta {
+      background: var(--bg-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 48px 0 88px;
+    }
+
+    .final-cta p {
+      color: #cbd5e1;
+      max-width: 600px;
+      margin: 0 auto 24px;
+    }
+
+    /* Sticky Mobile CTA */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 23, 42, 0.96);
+      padding: 10px 14px;
+      border-top: 1px solid #334155;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sticky-bar span {
+      color: var(--white);
+      font-size: 0.85rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .sticky-bar .btn {
+      width: auto;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.75fr;
+      }
+      .cards-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .btn {
+        width: auto;
+        min-width: 280px;
+      }
+      .sticky-bar {
+        display: none;
+      }
+      .final-cta {
+        padding-bottom: 56px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. HERO SECTION -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">For Nigerian Teens, Students, NYSC & Young Adults</span>
+        <h1>Six Months From Now, You Can Still Be Asking For Transport Fare—Or You Can Own A Real Income System.</h1>
+        <p>Stop falling for “buy land and build a filling station” advice meant for people with ₦50M in the bank. Here is the plain-English, step-by-step playbook showing <strong>50 real businesses</strong> you can start lean in Nigeria with your smartphone, exact apps, WhatsApp closing scripts, and honest math toward <strong>₦200K+/month</strong>.</p>
+        <a href="https://selar.com/z14c7581h3" class="btn btn-primary">Get Instant Access on Selar Now →</a>
+        <br />
+        <a href="#lead-magnet" class="btn-link">Not ready yet? Grab the Free Starter Kit (3 DM Scripts + ₦200K Math Sheet) first ↓</a>
+      </div>
+
+      <div class="video-slot">
+        <span class="badge">9:16 Video Embed Slot</span>
+        <h3>Replace with muted looping clip</h3>
+        <p>Show relatable Nigerian students or young adults studying/working on smartphones with captions: “Your phone can either consume your data—or pay for it.”</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. LEAD-MAGNET BRIDGE STRIP -->
+  <section id="lead-magnet" class="section section-light">
+    <div class="container narrow">
+      <div class="lead-box">
+        <h3>Want to Test the Waters First? Get the Free Starter Kit</h3>
+        <p class="micro" style="font-size: 0.95rem; margin-top: 0;">Drop your email below to receive <strong>3 Copy-Paste WhatsApp DM Scripts</strong> + the <strong>1-Page ₦200K Monthly Math Sheet</strong> free—so you can see how practical this system is before grabbing the full 70+ page guide.</p>
+
+        <form id="leadForm" class="lead-form">
+          <input type="text" id="firstName" placeholder="Your first name" required />
+          <input type="email" id="userEmail" placeholder="Your best email address" required />
+          <button type="submit" class="btn btn-primary">Send Me the Free Starter Kit</button>
+        </form>
+        <div id="formMsg" class="form-msg">✅ Got it! Connect this form to your Systeme.io webhook/email automation to deliver the freebie automatically.</div>
+
+        <p class="micro">No spam. Unsubscribe anytime. Ready for the full 50-business playbook? <a href="https://selar.com/z14c7581h3" style="color:#15803d; font-weight:700;">Skip straight to Selar checkout →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. EMPATHY & AGITATION STORY -->
+  <section class="section">
+    <div class="container narrow">
+      <h2>Let’s Be Honest: Most “Youth Business Advice” in Nigeria Is Pure Comedy.</h2>
+      <p>You open your phone looking for how to make honest money. What do you see? Someone sitting in a mansion telling a 17-year-old or an undergraduate to <em>“invest in real estate,” “open a mini-mart,”</em> or <em>“start a logistics fleet.”</em></p>
+      <p>Like ₦50 million is just resting quietly in your OPay or PalmPay.</p>
+      <p>Meanwhile, real life is staring at you:</p>
+      <ul class="clean-list">
+        <li>Data finishes before the week ends.</li>
+        <li>Transport fare keeps jumping.</li>
+        <li>You are tired of calling home for every small ₦3,000 need.</li>
+        <li>You have seen enough fake crypto signals and “overnight alert” promises to know they end in tears.</li>
+      </ul>
+      <p><strong>Here is the quiet cost nobody talks about:</strong> If you spend the next 6 to 12 months just scrolling, saving motivation reels, and waiting until you “have big capital,” prices will be higher, your peers who started small will already have repeat buyers, and you will still be at square one.</p>
+      <p><em>No dulling.</em> You do not need a filling station plot. You need a small, honest offer that solves an everyday Nigerian problem—and a clear guide that holds your hand from Day 1.</p>
+    </div>
+  </section>
+
+  <!-- 4. MECHANISM & VALUE STACK -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="narrow" style="margin-bottom: 18px;">
+        <h2>Inside the 70+ Page Playbook: What Makes This Different</h2>
+        <p>No vague “3-step secrets.” Every business inside <strong>50 Real Businesses for Nigerian Teens & Young Adults</strong> walks you through exact tools, pricing logic, and customer conversations so you can start lean.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Set 1 — Fast Cash & Campus/Street Services</h3>
+          <p>Low-cost, same-day demand plays (errands, repairs, quick-turn help) built for fast turnaround.</p>
+        </div>
+        <div class="card">
+          <h3>Set 2 — Digital & Creator Micro-Agencies</h3>
+          <p>Phone-friendly services you can deliver without waiting to go viral or own expensive gear.</p>
+        </div>
+        <div class="card">
+          <h3>Set 3 — Reselling, Sourcing & Lean Commerce</h3>
+          <p>Smart buying and selling angles designed to avoid dead stock and inflation traps.</p>
+        </div>
+        <div class="card">
+          <h3>Set 4 — Skill & Exam/Tutoring Engines</h3>
+          <p>High-trust teaching, prep, and coaching offers that grow naturally through referrals.</p>
+        </div>
+        <div class="card">
+          <h3>Set 5 — Local Utility & Hybrid Hustles</h3>
+          <p>Neighborhood needs and combo offers that turn one-time buyers into repeat monthly income.</p>
+        </div>
+      </div>
+
+      <div class="stack-box narrow" style="margin: 0 auto;">
+        <h3 style="text-align:center; font-size:1.3rem; margin-bottom:14px;">Everything You Get Right Now (v1.0)</h3>
+        <div class="stack-item"><span>✅ 70+ Page Core Guide (50 Lean Models across 5 Sets)</span><span class="stack-val">₦15,000</span></div>
+        <div class="stack-item"><span>✅ Exact Apps & Websites Walkthrough (Selar, OPay, WhatsApp, Canva, CapCut, Google Docs, Trends)</span><span class="stack-val">₦7,500</span></div>
+        <div class="stack-item"><span>✅ Plug-and-Play WhatsApp Closing Scripts</span><span class="stack-val">₦5,000</span></div>
+        <div class="stack-item"><span>✅ Illustrative ₦200K+/Month Math Sheets & Profit Checklists</span><span class="stack-val">₦4,000</span></div>
+        <div class="stack-item"><span>✅ Safe Ad & Promo Guardrails (Zero Ban / No Hype Rules)</span><span class="stack-val">₦5,000</span></div>
+
+        <div class="stack-total">
+          <p style="margin-bottom:4px;">Total Perceived Value: <span class="strike">₦36,500</span></p>
+          <p style="font-size:1.1rem; font-weight:800; color:#15803d; margin-bottom:0;">See Today’s Launch Price Directly on Selar</p>
+        </div>
+
+        <div style="text-align:center;">
+          <a href="https://selar.com/z14c7581h3" class="btn btn-primary">Claim the Complete Guide on Selar Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SOCIAL PROOF / EXAMPLE TEMPLATES -->
+  <section class="section">
+    <div class="container">
+      <div class="narrow" style="margin-bottom:20px;">
+        <h2>Real Voices (Swap These Templates With Your Real Buyer Reviews)</h2>
+        <p class="micro" style="font-size:0.9rem;">Note: The cards below are <strong>illustrative placeholder templates</strong>. Replace them with actual screenshots, parent notes, or student feedback once collected.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="quote-card">
+          <span class="quote-tag">Example Template • Teen + Guardian</span>
+          <p>“Reading this with my dad helped us pick a safe weekend service I can actually manage after school without hurting my studies.”</p>
+          <span class="quote-author">[Replace with Real Buyer Initial + State]</span>
+        </div>
+        <div class="quote-card">
+          <span class="quote-tag">Example Template • Undergraduate</span>
+          <p>“I stopped saving random foreign dropshipping videos. The WhatsApp scripts made reaching out to campus buyers way less awkward.”</p>
+          <span class="quote-author">[Replace with Real Buyer Initial + State]</span>
+        </div>
+        <div class="quote-card">
+          <span class="quote-tag">Example Template • NYSC / Young Adult</span>
+          <p>“The profit math check was a wake-up call. Once I subtracted data and transport, I finally knew how to price properly.”</p>
+          <span class="quote-author">[Replace with Real Buyer Initial + State]</span>
+        </div>
+        <div class="quote-card">
+          <span class="quote-tag">Example Template • Parent / Youth Leader</span>
+          <p>“Plain English, no flashy mansion promises, and clear rules on safety and guardian involvement.”</p>
+          <span class="quote-author">[Replace with Real Buyer Initial + State]</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TRUST & COMPLIANCE -->
+  <section class="section section-tint">
+    <div class="container narrow">
+      <div class="trust-box">
+        <h2>Built For Safety, Honesty & Real-World Nigerian Rules</h2>
+        <ul class="clean-list" style="margin-bottom:0;">
+          <li><strong>Under-18 / Secondary School Guidance:</strong> Never bypass age or KYC rules. Route payouts, bank accounts, and Meta/WhatsApp ad billing through a parent, guardian, teacher, or trusted youth leader where required.</li>
+          <li><strong>Honest Earnings & Effort Policy:</strong> This is a practical guide, not a lottery ticket. ₦200K+/month figures are illustrative math (e.g., ₦5K × 40 sales or ₦25K × 8 clients), not guaranteed earnings. Your results depend on consistency, local demand, and costs.</li>
+          <li><strong>Clear Scope (v1.0 vs Staged Updates):</strong> You get instant access to the 70+ page v1.0 PDF right after checkout. Any future extras (calculators, Q&A sessions) are staged updates—only promised once live and uploaded.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ ACCORDION -->
+  <section class="section">
+    <div class="container narrow">
+      <h2 style="text-align:center; margin-bottom:22px;">Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <button class="faq-q">Do I need a laptop to use this guide?<span>+</span></button>
+        <div class="faq-a">No. Almost every business set is built to start with a smartphone, data, and free/basic apps (WhatsApp, Canva, CapCut, Google Docs). A laptop helps later for speed, but it is not a day-one blocker.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Is this only for university students, or can secondary school teens & NYSC use it?<span>+</span></button>
+        <div class="faq-a">It works for all three. Secondary school students should pick after-school/weekend models and involve a parent, guardian, or youth leader for payments and safety. Undergrads, NYSC members, and young adults can execute around lectures or PPA hours.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">What if my parents think online business is a scam?<span>+</span></button>
+        <div class="faq-a">Show them this page. There are zero crypto signals, betting tips, or “send ₦10K to get ₦100K” schemes here—just normal services, tutoring, reselling, and digital skills Nigerians already pay for daily.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Will running ads get my Facebook or WhatsApp account banned?<span>+</span></button>
+        <div class="faq-a">The guide includes ad guardrails explaining what never to post (fake bank alerts, exaggerated income promises, spammy DM blasts) so you stay on the safe side of Meta and WhatsApp rules.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">How fast do I get the guide after paying on Selar?<span>+</span></button>
+        <div class="faq-a">Immediately. Once your transfer or card payment clears on Selar, you get instant download access—plus a backup link emailed straight to your inbox.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FINAL CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Same Phone. Same Data. Different Outcome Starting Today.</h2>
+      <p>Launch pricing won’t stay flat forever. Skip the “filling station” fairy tales, pick one lean offer from the 50 real models inside, and start building your first steady income stream today.</p>
+      <a href="https://selar.com/z14c7581h3" class="btn btn-primary">Yes — Take Me to Selar Checkout Now →</a>
+      <p class="micro" style="color:#94a3b8; margin-top:14px;">Secure checkout via Selar • Instant PDF download • Works on phone & PC</p>
+    </div>
+  </section>
+
+  <!-- STICKY MOBILE BAR -->
+  <div class="sticky-bar">
+    <span>50 Real Businesses<br /><small style="color:#facc15;">70+ Page Guide (v1.0)</small></span>
+    <a href="https://selar.com/z14c7581h3" class="btn btn-primary">Buy on Selar →</a>
+  </div>
+
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        item.classList.toggle('active');
+      });
+    });
+
+    // Lead Magnet Form Handler (swap with Systeme.io form action when live)
+    const leadForm = document.getElementById('leadForm');
+    const formMsg = document.getElementById('formMsg');
+    if (leadForm) {
+      leadForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formMsg.style.display = 'block';
+        leadForm.reset();
+      });
+    }
+  </script>
+</body>
+</html>
